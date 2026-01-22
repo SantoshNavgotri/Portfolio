@@ -1,14 +1,64 @@
 import React, { useEffect, useRef, useState } from "react";
 
 const Skills = () => {
+
   const skills = [
-    { name: "HTML5", percentage: 95, color: "#ff5722", iconPath: "M12 2L2 5.5L3.5 19L12 22L20.5 19L22 5.5L12 2ZM18.5 17.5L12 19.5L5.5 17.5L4.5 7H19.5L18.5 17.5Z" },
-    { name: "CSS3", percentage: 90, color: "#2965f1", iconPath: "M12 2L2 5.5L3.5 19L12 22L20.5 19L22 5.5L12 2ZM18.5 17.5L12 19.5L5.5 17.5L4.5 7H19.5L18.5 17.5Z" },
-    { name: "JavaScript", percentage: 85, color: "#f7df1e", iconPath: "M3 3H21V21H3V3ZM12.5 16.5C12.5 15 13.5 14.5 14.5 14.5C15.5 14.5 16 15 16 16.5V19H18V16C18 13.5 16.5 12.5 14.5 12.5C12.5 12.5 11 13.5 11 15.5H12.5ZM7 19H9V12.5H7V19Z" },
-    { name: "React JS", percentage: 80, color: "#61dafb", iconPath: "M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM12 10.5C11.17 10.5 10.5 11.17 10.5 12C10.5 12.83 11.17 13.5 12 13.5C12.83 13.5 13.5 12.83 13.5 12C13.5 11.17 12.83 10.5 12 10.5Z" },
-    { name: "Git", percentage: 75, color: "#f05032", iconPath: "M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM14.5 14.5L12 17L9.5 14.5L11 13V9H13V13L14.5 14.5Z" },
-    { name: "Tailwind", percentage: 90, color: "#38bdf8", iconPath: "M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM8 14C6.9 14 6 13.1 6 12C6 10.9 6.9 10 8 10C9.1 10 10 10.9 10 12C10 13.1 9.1 14 8 14ZM16 14C14.9 14 14 13.1 14 12C14 10.9 14.9 10 16 10C17.1 10 18 10.9 18 12C18 13.1 17.1 14 16 14Z" }
-  ];
+  {
+    name: "HTML5",
+    percentage: 95,
+    color: "#ff5722",
+    iconPath: "M12 2L2 5.5L3.5 19L12 22L20.5 19L22 5.5L12 2Z"
+  },
+  {
+    name: "CSS3",
+    percentage: 90,
+    color: "#2965f1",
+    iconPath: "M12 2L2 5.5L3.5 19L12 22L20.5 19L22 5.5L12 2Z"
+  },
+  {
+    name: "JavaScript",
+    percentage: 88,
+    color: "#f7df1e",
+    iconPath: "M3 3H21V21H3V3Z"
+  },
+  {
+    name: "React.js",
+    percentage: 85,
+    color: "#61dafb",
+    iconPath: "M12 2C6.48 2 2 6.48 2 12S6.48 22 12 22 22 17.52 22 12 17.52 2 12 2Z"
+  },
+  {
+    name: "Node.js",
+    percentage: 80,
+    color: "#3c873a",
+    iconPath: "M12 2L21 7V17L12 22L3 17V7L12 2Z"
+  },
+  {
+    name: "Express.js",
+    percentage: 75,
+    color: "#000000",
+    iconPath: "M4 12H20"
+  },
+  {
+    name: "MongoDB",
+    percentage: 78,
+    color: "#4db33d",
+    iconPath: "M12 2C10 6 8 10 8 14C8 18 12 22 12 22C12 22 16 18 16 14C16 10 14 6 12 2Z"
+  },
+  {
+    name: "Git",
+    percentage: 75,
+    color: "#f05032",
+    iconPath: "M12 2C6.48 2 2 6.48 2 12S6.48 22 12 22 22 17.52 22 12 17.52 2 12 2Z"
+  },
+  {
+    name: "Tailwind CSS",
+    percentage: 85,
+    color: "#38bdf8",
+    iconPath: "M12 6C9 6 7 8 7 11C7 14 9 16 12 16C15 16 17 14 17 11C17 8 15 6 12 6Z"
+  }
+];
+
 
   return (
     <section id="skills" className="skills-wrapper">

@@ -1,76 +1,90 @@
 import React from "react";
 
 function Footer() {
-  
+
+  const handleFooterClick = (e, targetId) => {
+    e.preventDefault();
+    const element = document.getElementById(targetId);
+    if (element) {
+      window.scrollTo({
+        top: element.offsetTop - 80,
+        behavior: "smooth",
+      });
+    }
+  };
+
   const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
     <footer className="footer">
       <div className="container">
-        
+
         <div className="footer-content">
-          
-          {/* --- 1. BRAND & INFO --- */}
+
+          {/* --- BRAND --- */}
           <div className="footer-brand">
             <div className="logo">
-              Dev<span className="accent">Portfolio</span>
+              Santosh<span className="accent">Portfolio</span>
             </div>
+
             <p className="description">
               Building scalable and pixel-perfect digital experiences with a focus on performance and design.
             </p>
-            
-            {/* Social Icons (Clickable - Open New Tab) */}
+
+            {/* ===== SOCIAL ICONS (FIXED) ===== */}
             <div className="social-icons">
-              
-              {/* Github */}
-              <a 
-                href="https://github.com/soniji203" 
-                target="_blank" 
-                rel="noopener noreferrer" 
+
+              {/* GitHub */}
+              <a
+                href="https://github.com/SantoshNavgotri"
+                target="_blank"
+                rel="noreferrer"
                 className="icon"
                 aria-label="GitHub"
               >
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.1 3.29 9.43 7.86 10.96.58.11.79-.25.79-.56v-2.17c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.21 1.79 1.21 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.75-1.56-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.45.11-3.03 0 0 .97-.31 3.18 1.18a11.02 11.02 0 012.9-.39c.99 0 1.99.13 2.9.39 2.2-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.74.11 3.03.75.81 1.2 1.84 1.2 3.1 0 4.43-2.69 5.4-5.25 5.68.42.36.8 1.09.8 2.2v3.27c0 .31.21.67.8.56A11.52 11.52 0 0023.5 12C23.5 5.74 18.27.5 12 .5z"/>
+                </svg>
               </a>
-              
-              {/* LinkedIn (Add your link here) */}
-              <a 
-                href="https://www.linkedin.com/in/your-profile" 
-                target="_blank" 
-                rel="noopener noreferrer" 
+
+              {/* LinkedIn */}
+              <a
+                href="https://linkedin.com/in/santosh-navgotri-3b25b426b"
+                target="_blank"
+                rel="noreferrer"
                 className="icon"
                 aria-label="LinkedIn"
               >
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.07c.67-1.27 2.3-2.6 4.73-2.6 5.06 0 6 3.33 6 7.67V24h-5v-7.68c0-1.83-.03-4.18-2.55-4.18-2.55 0-2.94 1.99-2.94 4.05V24h-5V8z"/>
+                </svg>
               </a>
 
             </div>
           </div>
 
-          {/* --- 2. MENU (Non-Clickable) --- */}
+          {/* --- MENU --- */}
           <div className="footer-list">
             <h4>Menu</h4>
             <ul>
-              <li>Home</li>
-              <li>About</li>
-              <li>Projects</li>
-              <li>Contact</li>
+              <li><a href="#home" onClick={(e) => handleFooterClick(e, "home")}>Home</a></li>
+              <li><a href="#about" onClick={(e) => handleFooterClick(e, "about")}>About</a></li>
+              <li><a href="#projects" onClick={(e) => handleFooterClick(e, "projects")}>Projects</a></li>
+              <li><a href="#contact" onClick={(e) => handleFooterClick(e, "contact")}>Contact</a></li>
             </ul>
           </div>
 
-          {/* --- 3. SERVICES (Non-Clickable) --- */}
+          {/* --- SERVICES --- */}
           <div className="footer-list">
             <h4>Services</h4>
             <ul>
-              <li>Frontend Dev</li>
-              <li>UI/UX Design</li>
-              <li>Web Optimization</li>
-              <li>React Development</li>
+              <li>MERN Stack Development</li>
+              <li>Frontend Development (React)</li>
+              <li>Backend Development (Node & Express)</li>
+              <li>MongoDB Database Design</li>
+              <li>API Development</li>
             </ul>
           </div>
 
@@ -78,133 +92,96 @@ function Footer() {
 
         <div className="divider"></div>
 
-        {/* --- BOTTOM BAR --- */}
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} DevPortfolio. All rights reserved.</p>
-          
-          <button onClick={scrollToTop} className="scroll-top">
+          <p>© {new Date().getFullYear()}  SantoshPortfolio. All rights reserved.</p>
+          <button className="scroll-top" onClick={scrollToTop}>
             Back to Top ↑
           </button>
         </div>
 
       </div>
 
-      {/* --- CSS STYLES --- */}
+      {/* ===== SAME CSS (NO CHANGE) ===== */}
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
-
         .footer {
-          /* New Modern Gradient Background */
           background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
           color: #fff;
-          font-family: 'Outfit', sans-serif;
           padding: 80px 20px 30px;
-          border-top: 1px solid rgba(255, 255, 255, 0.05);
         }
 
-        .container {
-          max-width: 1200px;
-          margin: 0 auto;
-        }
+        .container { max-width: 1200px; margin: auto; }
 
-        /* --- CONTENT GRID --- */
         .footer-content {
           display: grid;
-          grid-template-columns: 2fr 1fr 1fr; /* Brand takes more space */
+          grid-template-columns: 2fr 1fr 1fr;
           gap: 60px;
-          margin-bottom: 60px;
         }
 
-        /* Brand */
-        .footer-brand .logo {
-          font-size: 26px;
-          font-weight: 700;
-          margin-bottom: 15px;
-          letter-spacing: -0.5px;
-        }
-        .accent { color: #38bdf8; } /* Light Blue */
+        .logo { font-size: 26px; font-weight: 700; }
+        .accent { color: #38bdf8; }
 
         .description {
-          color: #94a3b8; /* Slate 400 */
-          line-height: 1.6;
-          font-size: 1rem;
-          margin-bottom: 25px;
+          color: #94a3b8;
           max-width: 350px;
+          margin: 15px 0 25px;
         }
 
-        /* Socials */
-        .social-icons {
-          display: flex;
-          gap: 15px;
-        }
+        .social-icons { display: flex; gap: 12px; }
+
         .icon {
-          width: 40px; height: 40px;
-          background: rgba(255, 255, 255, 0.05);
+          width: 40px;
+          height: 40px;
+          border: 1px solid rgba(255,255,255,0.2);
           border-radius: 50%;
-          display: flex; align-items: center; justify-content: center;
+          display: flex;
+          align-items: center;
+          justify-content: center;
           color: #cbd5e1;
-          transition: all 0.3s ease;
-          border: 1px solid rgba(255, 255, 255, 0.1);
+          transition: 0.3s;
         }
+
         .icon:hover {
           background: #38bdf8;
           color: #0f172a;
-          border-color: #38bdf8;
-          transform: translateY(-3px);
         }
 
-        /* Lists (Menu & Services) */
-        .footer-list h4 {
-          font-size: 1.1rem;
-          font-weight: 600;
-          margin-bottom: 20px;
-          color: #fff;
-        }
-        .footer-list ul {
-          list-style: none;
-          padding: 0;
-          margin: 0;
-        }
+        .footer-list h4 { margin-bottom: 20px; }
+
+        .footer-list ul { list-style: none; padding: 0; }
+
         .footer-list li {
-          color: #94a3b8;
           margin-bottom: 12px;
-          font-size: 0.95rem;
-          cursor: default; /* Non-clickable cursor */
+          color: #94a3b8;
         }
-        
-        /* Divider */
+
+        .footer-list a {
+          color: #94a3b8;
+          text-decoration: none;
+        }
+
+        .footer-list a:hover { color: #38bdf8; }
+
         .divider {
           height: 1px;
-          background: rgba(255, 255, 255, 0.1);
-          width: 100%;
-          margin-bottom: 25px;
+          background: rgba(255,255,255,0.1);
+          margin: 30px 0;
         }
 
-        /* Bottom */
         .footer-bottom {
           display: flex;
           justify-content: space-between;
           align-items: center;
           color: #64748b;
-          font-size: 0.9rem;
-        }
-        .scroll-top {
-          background: rgba(255, 255, 255, 0.05);
-          border: 1px solid rgba(255, 255, 255, 0.1);
-          color: #fff;
-          padding: 8px 16px;
-          border-radius: 50px;
-          cursor: pointer;
-          font-size: 0.85rem;
-          transition: 0.3s;
-        }
-        .scroll-top:hover {
-          background: #38bdf8;
-          color: #0f172a;
-          border-color: #38bdf8;
         }
 
-        /* --- RESPONSIVE --- */
+        .scroll-top {
+          padding: 8px 16px;
+          border-radius: 50px;
+          border: 1px solid rgba(255,255,255,0.2);
+          background: transparent;
+          color: #fff;
+        }
+
         @media (max-width: 900px) {
           .footer-content { grid-template-columns: 1fr; gap: 40px; }
           .footer-bottom { flex-direction: column; gap: 15px; }

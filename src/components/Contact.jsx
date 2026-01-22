@@ -1,5 +1,5 @@
 import React, { useState, useRef } from "react";
-import emailjs from "@emailjs/browser"; 
+// import emailjs from "@emailjs/browser"; 
 
 function Contact() {
   const form = useRef(); 
@@ -51,7 +51,7 @@ function Contact() {
                   <div className="icon">📧</div>
                   <div>
                     <h4>Email</h4>
-                    <p>devsoniji203@gmail.com</p>
+                    <p>santoshnavgotri@gmail.com</p>
                   </div>
                 </div>
                 <div className="glass-info">
@@ -65,8 +65,8 @@ function Contact() {
 
               {/* Socials */}
               <div className="social-row">
-                <a href="https://github.com/soniji203" target="_blank" className="s-icon">GitHub</a>
-                <a href="#" target="_blank" className="s-icon">LinkedIn</a>
+                <a href="https://github.com/SantoshNavgotri" target="_blank" className="s-icon">GitHub</a>
+                <a href="inkedin.com/in/santosh-navgotri-3b25b426b" target="_blank" className="s-icon">LinkedIn</a>
                 <a href="#" target="_blank" className="s-icon">Twitter</a>
               </div>
             </div>

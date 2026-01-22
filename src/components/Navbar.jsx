@@ -45,7 +45,7 @@ function Navbar() {
         
         {/* --- LOGO --- */}
         <div className="logo" onClick={(e) => handleNavClick(e, 'home')}>
-          Dev<span className="accent">Portfolio</span>
+          Santosh<span className="accent">Portfolio</span>
           <div className="logo-dot"></div>
         </div>
 
@@ -97,7 +97,7 @@ function Navbar() {
           </div>
           
           <div className="mobile-footer">
-            <p>Designed & Built by Dev Soni</p>
+            <p>Designed & Built by Santosh Navgotri</p>
           </div>
         </div>
 
