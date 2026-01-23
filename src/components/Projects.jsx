@@ -8,8 +8,8 @@ function Projects() {
           desc: "E-commerce UI inspired by Amazon with product listings, cart functionality, and responsive design.",
           tech: ["React JS", "Firebase", "Stripe"],
           image: "https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?q=80&w=1000&auto=format&fit=crop",
-          liveLink: "https://github.com/soniji203/Amazon_Clone",
-          codeLink: "https://github.com/soniji203/Amazon_Clone",
+          liveLink: "#",
+          codeLink: "#",
           color: "#ff9900",
         },
         {

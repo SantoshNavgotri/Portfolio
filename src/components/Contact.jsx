@@ -1,5 +1,5 @@
 import React, { useState, useRef } from "react";
-// import emailjs from "@emailjs/browser"; 
+import emailjs from "@emailjs/browser"; 
 
 function Contact() {
   const form = useRef(); 
@@ -9,9 +9,9 @@ function Contact() {
     e.preventDefault();
     setFormStatus("submitting");
 
-    const SERVICE_ID = "service_f285v2q"; 
-    const TEMPLATE_ID = "template_8o1o3cu";
-    const PUBLIC_KEY = "2KlR_Xumk3twIm1MU";
+    const SERVICE_ID = "service_d4n94xj"; 
+    const TEMPLATE_ID = "template_cqvnhby";
+    const PUBLIC_KEY = "ImVtilzqQG8Kma5LD";
 
     emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form.current, PUBLIC_KEY)
       .then((result) => {
